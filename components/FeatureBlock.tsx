@@ -48,12 +48,12 @@ export default function FeatureBlock({
         <Reveal className={reverse ? 'lg:order-2' : ''}>
           <p className="section-tag">{eyebrow}</p>
           <h2 className="section-title mt-4 max-w-2xl">{title}</h2>
-          <div className="mt-6 h-px w-16 bg-indigo" />
+          <div className="mt-6 h-px w-16 bg-violet" />
           <p className="section-sub mt-6">{body}</p>
           <ul className="mt-7 space-y-2.5">
             {bullets.map((b) => (
               <li key={b} className="flex items-start gap-3 text-sm text-slate-ink">
-                <span className="mt-1 grid h-5 w-5 flex-shrink-0 place-items-center rounded-full bg-indigo/15 text-indigo">
+                <span className="mt-1 grid h-5 w-5 flex-shrink-0 place-items-center rounded-full bg-violet/15 text-violet">
                   <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden>
                     <path
                       d="M2 5l2 2 4-4"

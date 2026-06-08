@@ -22,8 +22,8 @@ export default function ModulesGrid() {
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {modules.map((m, i) => (
             <Reveal key={m.key} delay={(i % 4) * 0.06}>
-              <div className="group flex h-full flex-col rounded-2xl border border-slate-line bg-white p-7 transition hover:-translate-y-1 hover:border-indigo/40 hover:shadow-glow">
-                <span className="grid h-12 w-12 place-items-center rounded-xl bg-mist text-indigo transition group-hover:bg-indigo group-hover:text-white">
+              <div className="group flex h-full flex-col rounded-2xl border border-slate-line bg-white p-7 transition hover:-translate-y-1 hover:border-violet/40 hover:shadow-glow">
+                <span className="grid h-12 w-12 place-items-center rounded-xl bg-mist text-violet transition group-hover:bg-violet group-hover:text-white">
                   <ModuleIcon iconKey={m.key} />
                 </span>
                 <h3 className="mt-6 font-display text-lg font-bold text-slate-ink">

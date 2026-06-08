@@ -20,13 +20,13 @@ export default function ParaQuien() {
           {f.columns.map((col, i) => (
             <Reveal key={col.title} delay={i * 0.08}>
               <article className="h-full rounded-2xl border border-slate-line bg-cream p-8 transition hover:-translate-y-1 hover:shadow-glow">
-                <span className="grid h-10 w-10 place-items-center rounded-lg bg-indigo/15 font-display text-sm font-extrabold text-indigo">
+                <span className="grid h-10 w-10 place-items-center rounded-lg bg-violet/15 font-display text-sm font-extrabold text-violet">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <h3 className="mt-5 font-display text-xl font-bold text-slate-ink">
                   {col.title}
                 </h3>
-                <div className="mt-3 h-px w-10 bg-indigo/60" />
+                <div className="mt-3 h-px w-10 bg-violet/60" />
                 <p className="mt-4 text-sm leading-relaxed text-slate">{col.body}</p>
               </article>
             </Reveal>

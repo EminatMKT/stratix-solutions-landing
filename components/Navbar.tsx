@@ -27,8 +27,8 @@ export default function Navbar() {
     <header
       className={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-navy/95 shadow-[0_1px_0_0_rgba(255,255,255,0.06)] backdrop-blur'
-          : 'bg-navy'
+          ? 'bg-black/95 shadow-[0_1px_0_0_rgba(255,255,255,0.06)] backdrop-blur'
+          : 'bg-black'
       }`}
     >
       <div className="container-x flex h-20 items-center justify-between">
@@ -70,7 +70,7 @@ export default function Navbar() {
       </div>
 
       {menuOpen && (
-        <div className="fixed inset-0 z-[60] flex flex-col bg-navy px-6 py-6 text-white lg:hidden">
+        <div className="fixed inset-0 z-[60] flex flex-col bg-black px-6 py-6 text-white lg:hidden">
           <div className="flex items-center justify-between">
             <Logo variant="light" />
             <div className="flex items-center gap-3">

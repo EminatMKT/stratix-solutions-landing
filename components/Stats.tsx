@@ -40,8 +40,9 @@ export default function Stats() {
   const { t } = useLanguage()
   const items = t.stats.items
   return (
-    <section className="relative overflow-hidden bg-navy">
-      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy-800 to-indigo-700" />
+    <section className="relative overflow-hidden bg-black">
+      <div className="absolute inset-0 bg-gradient-to-b from-black to-surface" />
+      <div className="absolute -right-32 -top-20 h-72 w-72 rounded-full bg-violet/20 blur-3xl" />
       <div className="container-x relative grid gap-10 py-20 md:grid-cols-4">
         {items.map((s) => (
           <div key={s.label} className="text-center">

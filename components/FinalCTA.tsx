@@ -13,9 +13,9 @@ export default function FinalCTA() {
       className="relative overflow-hidden py-28 text-white md:py-36"
     >
       <div className="absolute inset-0 -z-10 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-navy via-navy-800 to-indigo-700" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black to-surface" />
         <div className="absolute -right-32 -top-32 h-[28rem] w-[28rem] rounded-full bg-violet/30 blur-3xl" />
-        <div className="absolute -left-40 bottom-0 h-[24rem] w-[24rem] rounded-full bg-indigo/30 blur-3xl" />
+        <div className="absolute -left-40 bottom-0 h-[24rem] w-[24rem] rounded-full bg-lilac/20 blur-3xl" />
         <svg
           className="absolute inset-0 h-full w-full"
           viewBox="0 0 1440 720"
@@ -43,7 +43,7 @@ export default function FinalCTA() {
           <h2 className="section-title-light mx-auto mt-5 max-w-3xl">{c.title}</h2>
         </Reveal>
         <Reveal delay={0.1}>
-          <div className="mx-auto mt-7 h-px w-16 bg-indigo-300/70" />
+          <div className="mx-auto mt-7 h-px w-16 bg-lilac/70" />
         </Reveal>
         <Reveal delay={0.15}>
           <p className="section-sub-light mx-auto mt-6 text-center text-white/85">{c.sub}</p>

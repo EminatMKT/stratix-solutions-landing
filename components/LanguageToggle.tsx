@@ -22,7 +22,7 @@ export default function LanguageToggle({ variant = 'navbar' }: { variant?: Varia
           aria-pressed={lang === l}
           onClick={() => setLang(l as Locale)}
           className={`rounded-full px-2.5 py-1 uppercase transition ${
-            lang === l ? 'bg-indigo text-white shadow-card' : 'text-white/65 hover:text-white'
+            lang === l ? 'bg-violet text-white shadow-card' : 'text-white/65 hover:text-white'
           }`}
         >
           {l}

@@ -9,7 +9,7 @@ export default function Footer() {
   const { t } = useLanguage()
   const f = t.footer
   return (
-    <footer className="bg-navy text-white/80">
+    <footer className="bg-black text-white/80">
       <div className="container-x py-20">
         <div className="grid gap-12 lg:grid-cols-[2fr_1fr_1fr_1fr]">
           <div>
@@ -21,7 +21,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
-                className="grid h-9 w-9 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-indigo hover:text-indigo"
+                className="grid h-9 w-9 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-violet hover:text-violet"
               >
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden>
                   <path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zM8.3 18.3H5.7v-8h2.6v8zM7 9.2A1.5 1.5 0 117 6.2a1.5 1.5 0 010 3zM18.3 18.3h-2.6V14c0-1-.4-1.7-1.4-1.7-.8 0-1.2.5-1.4 1-.1.2-.1.5-.1.7v4.3h-2.6s0-7.3 0-8h2.6v1.1c.3-.5 1-1.3 2.5-1.3 1.8 0 3.1 1.2 3.1 3.6v4.6z" />

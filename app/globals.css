@@ -21,9 +21,9 @@
     @apply mx-auto w-full max-w-container px-6 lg:px-10;
   }
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-indigo px-7 py-3.5
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-violet px-7 py-3.5
            text-sm font-semibold text-white shadow-card transition
-           hover:bg-indigo-600 hover:-translate-y-0.5 hover:shadow-lift;
+           hover:bg-violetLight hover:-translate-y-0.5 hover:shadow-lift;
   }
   .btn-ghost-light {
     @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/30
@@ -33,15 +33,15 @@
   .btn-ghost-dark {
     @apply inline-flex items-center justify-center gap-2 rounded-full border border-slate-line
            bg-white px-7 py-3.5 text-sm font-semibold text-slate-ink transition
-           hover:border-navy hover:text-navy;
+           hover:border-black hover:text-black;
   }
   .section-tag {
-    @apply inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-indigo
-           before:block before:h-px before:w-8 before:bg-indigo before:content-[''];
+    @apply inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-violet
+           before:block before:h-px before:w-8 before:bg-violet before:content-[''];
   }
   .section-tag-light {
-    @apply inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-indigo-300
-           before:block before:h-px before:w-8 before:bg-indigo-300 before:content-[''];
+    @apply inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-lilac
+           before:block before:h-px before:w-8 before:bg-lilac before:content-[''];
   }
   .section-title {
     @apply font-display text-4xl font-extrabold leading-[1.04] text-slate-ink

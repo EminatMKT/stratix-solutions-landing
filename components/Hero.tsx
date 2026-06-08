@@ -12,11 +12,11 @@ export default function Hero() {
 
   return (
     <section className="relative overflow-hidden pt-32 pb-20 text-white md:pt-40 md:pb-28">
-      {/* Layered navy → indigo background */}
+      {/* Flat black with a hint of surface — electric-violet decorative orbs */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-navy via-navy-800 to-indigo-700" />
-        <div className="absolute -left-32 top-10 h-[28rem] w-[28rem] rounded-full bg-indigo/30 blur-3xl" />
-        <div className="absolute -right-40 top-40 h-[34rem] w-[34rem] rounded-full bg-violet/30 blur-3xl" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black to-surface" />
+        <div className="absolute -left-32 top-10 h-[28rem] w-[28rem] rounded-full bg-violet/30 blur-3xl" />
+        <div className="absolute -right-40 top-40 h-[34rem] w-[34rem] rounded-full bg-lilac/20 blur-3xl" />
         {/* Subtle diagonal slash bands */}
         <svg
           className="absolute inset-0 h-full w-full"
@@ -44,7 +44,7 @@ export default function Hero() {
           transition={{ duration: 0.5 }}
           className="inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 backdrop-blur"
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-indigo-300" />
+          <span className="h-1.5 w-1.5 rounded-full bg-lilac" />
           <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/85">
             {h.eyebrow}
           </span>

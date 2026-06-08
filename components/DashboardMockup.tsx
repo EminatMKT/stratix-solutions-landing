@@ -39,8 +39,8 @@ export default function DashboardMockup({ variant = 'dashboard' }: { variant?: V
 
 function Sidebar() {
   return (
-    <aside className="flex flex-col items-center gap-2 bg-navy py-3">
-      <div className="grid h-8 w-8 place-items-center rounded-lg bg-indigo font-display text-xs font-extrabold text-white">
+    <aside className="flex flex-col items-center gap-2 bg-black py-3">
+      <div className="grid h-8 w-8 place-items-center rounded-lg bg-violet font-display text-xs font-extrabold text-white">
         S
       </div>
       <div className="mt-2 h-px w-7 bg-white/10" />
@@ -49,7 +49,7 @@ function Sidebar() {
           <span
             key={s.key}
             className={`grid h-8 w-8 place-items-center rounded-lg transition ${
-              s.active ? 'bg-indigo text-white' : 'text-white/55 hover:bg-white/5'
+              s.active ? 'bg-violet text-white' : 'text-white/55 hover:bg-white/5'
             }`}
           >
             <ModuleIcon iconKey={s.key} className="h-4 w-4" />
@@ -72,7 +72,7 @@ function TopBar({ title, subtitle }: { title: string; subtitle: string }) {
       </div>
       <div className="flex items-center gap-3">
         <div className="hidden h-7 w-44 rounded-full bg-mist md:block" />
-        <div className="grid h-7 w-7 place-items-center rounded-full bg-indigo text-[10px] font-bold text-white">
+        <div className="grid h-7 w-7 place-items-center rounded-full bg-violet text-[10px] font-bold text-white">
           E
         </div>
       </div>
@@ -147,7 +147,7 @@ function ChartCard() {
             <span
               key={b}
               className={`rounded-md px-2 py-0.5 text-[10px] font-semibold ${
-                i === 2 ? 'bg-indigo text-white' : 'text-slate-mute'
+                i === 2 ? 'bg-violet text-white' : 'text-slate-mute'
               }`}
             >
               {b}
@@ -212,13 +212,13 @@ function TableCard() {
           </div>
           <div className="font-display text-sm font-bold text-slate-ink">June</div>
         </div>
-        <span className="text-[10px] font-semibold text-indigo">View all →</span>
+        <span className="text-[10px] font-semibold text-violet">View all →</span>
       </div>
       <div className="mt-3 divide-y divide-slate-line/60">
         {rows.map((r) => (
           <div key={r.name} className="flex items-center justify-between py-2">
             <div className="flex items-center gap-2.5">
-              <div className="grid h-6 w-6 place-items-center rounded-md bg-mist text-[10px] font-bold text-indigo">
+              <div className="grid h-6 w-6 place-items-center rounded-md bg-mist text-[10px] font-bold text-violet">
                 {r.name[0]}
               </div>
               <div>
@@ -274,7 +274,7 @@ function CampaignList() {
           </div>
           <div className="font-display text-sm font-bold text-slate-ink">This month</div>
         </div>
-        <span className="rounded-full bg-indigo px-2 py-0.5 text-[10px] font-bold text-white">
+        <span className="rounded-full bg-violet px-2 py-0.5 text-[10px] font-bold text-white">
           + New
         </span>
       </div>
