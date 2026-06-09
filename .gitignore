@@ -31,4 +31,7 @@ next-env.d.ts
 # Claude Code local settings (personal, not shared)
 .claude/settings.local.json
 
+# Temporary files
+.tmp/
+
 .vercel
